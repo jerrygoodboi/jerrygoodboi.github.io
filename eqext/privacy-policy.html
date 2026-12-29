@@ -15,7 +15,7 @@
 </head>
 <body>
   <h1>eqext Privacy Policy</h1>
-  <p class="muted">Effective date: November 23, 2026</p>
+  <p class="muted">Effective date: December 8, 2026</p>
 
   <p>eqext ("the app") is an audio equalizer for Android. This policy explains what information the app handles. In short: <strong>we (the developer) do not collect any personal data. The app shows ads from Google AdMob, and Google may collect some data to serve those ads, as described below.</strong></p>
 
@@ -36,6 +36,7 @@
   <h2>Information processed on your device</h2>
   <ul>
     <li><strong>Audio:</strong> the app applies Android's built-in audio effects to the playback of music and video apps. Audio is processed in real time by the Android system and is never recorded, stored or transmitted. The app does not use the microphone.</li>
+    <li><strong>Live spectrum (optional):</strong> if you switch on the live spectrum (RTA), the app uses Android's Visualizer effect to read the frequency levels of the music that is playing, so it can draw them on screen. Android requires the "Record audio" permission for this. It only runs while the app is open, the levels are used for the display only, and no audio is recorded, stored or transmitted. The app never opens the microphone.</li>
     <li><strong>Connected audio device names:</strong> to switch equalizer profiles automatically, the app reads the name of the current audio output (for example the name of your Bluetooth headphones). This name is stored only on your device, alongside your settings.</li>
     <li><strong>Player app names:</strong> the app shows which player is being equalized (for example "YouTube Music"). This is not stored or shared.</li>
     <li><strong>Settings and presets:</strong> your equalizer settings and saved presets are stored locally on your device. They are removed when you uninstall the app or use "Reset all settings".</li>
@@ -49,6 +50,8 @@
     <li><strong>Notifications / foreground service:</strong> to keep the equalizer running in the background and show its on/off control.</li>
     <li><strong>Run at startup:</strong> to restart the equalizer after your phone reboots.</li>
     <li><strong>Modify audio settings:</strong> to apply audio effects.</li>
+    <li><strong>Record audio (asked only if you turn on the live spectrum):</strong> required by Android for the Visualizer effect that measures the playing music's frequency levels. The microphone is never used.</li>
+    <li><strong>Dump system state (optional, only if you grant it yourself over ADB):</strong> lets the app see which apps are currently playing audio, so it can equalize players that don't announce themselves (for example YouTube). This list stays on your device and is never stored or sent.</li>
     <li><strong>Internet / advertising ID:</strong> used only by Google AdMob to load ads.</li>
   </ul>
 
